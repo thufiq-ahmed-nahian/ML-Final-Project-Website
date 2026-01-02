@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Prediction History | CaloBurn</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="home.css">
+
+  <!-- Internal CSS -->
+  <style>
+    main {
+      font-family: "Segoe UI", sans-serif;
+      background: white;
+      margin: 0;
+      padding: 40px;
+      position: relative;
+    }
+
+    h1 {
+      text-align: center;
+      color: #0077ff;
+      margin-bottom: 30px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #ffffff;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    th,
+    td {
+      padding: 12px 14px;
+      text-align: center;
+      border-bottom: 1px solid #ddd;
+    }
+
+    th {
+      background: #2bb6e9;
+      color: #fff;
+      font-weight: 600;
+    }
+
+    tr:hover {
+      background: #f0f7ff;
+    }
+
+    .empty {
+      text-align: center;
+      color: gray;
+      margin-top: 20px;
+    }
+
+    .delete-btn {
+      background: #ff4d4d;
+      border: none;
+      color: white;
+      padding: 6px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 13px;
+    }
+
+    .delete-btn:hover {
+      background: #d93636;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header style="width: 100%;">
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar" style="display: flex; justify-content: space-evenly; margin-bottom: 100px;">
+      <a href="home.html" class="logo">Calo<span>Burn</span></a>
+
+      <div class="nav-links">
+        <a href="home.html">Home</a>
+        <a href="prediction_history.html">Prediction History</a>
+        <a href="workouts.html">some Workout Sugessions</a>
+      </div>
+
+    </nav>
+
+  </header>
+
+  <main>
+    <h1> Prediction History</h1>
+
+
+    <table id="historyTable">
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Gender</th>
+          <th>Age</th>
+          <th>Height</th>
+          <th>Weight</th>
+          <th>Workout Duration</th>
+          <th>Heart Rate</th>
+          <th>Body Temp</th>
+          <th>Model</th>
+          <th>Calories_burned</th>
+          <th>Action</th>
+
+        </tr>
+      </thead>
+
+      <tbody id="historyBody"></tbody>
+    </table>
+
+    <p id="emptyMsg" class="empty"></p>
+
+  </main>
+
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer" style="margin-top: 300px;">
+    <div class="footer-content">
+
+      <div class="footer-col">
+        <h3>CaloBurn</h3>
+        <p>An Intelligent Health & <br>Fitness Monitoring System Using Machine Learning</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Features</h4>
+        <ul>
+          <li>ML-powered prediction</li>
+          <li>Model-wise calorie prediction</li>
+          <li>Prediction history</li>
+          <li>BMI & Daily Calorie Demand Calculation</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Disclaimer</h4>
+        <p>Educational use only.<br>Not medical advice.</p>
+      </div>
+
+    </div>
+
+    <p class="copyright">
+      © 2025 CaloBurn. All rights reserved.
+    </p>
+  </footer>
+
+  <!-- Supabase -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+  <!-- Fetch Logic -->
+  <script src="prediction_history.js"></script>
+
+</body>
+
+</html>

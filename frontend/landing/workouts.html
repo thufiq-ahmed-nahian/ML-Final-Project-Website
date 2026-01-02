@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CaloBurn | Daily Workouts</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="home.css">
+
+<style>
+body{
+  margin:0;
+  font-family: "Segoe UI", sans-serif;
+  background:#f4f9ff;
+  color:#222;
+}
+
+/* Header */
+.header{
+  background:#2bb6e9;
+  padding:30px;
+  text-align:center;
+  color:#000;
+}
+.header h1{
+  font-size:36px;
+  margin-bottom:10px;
+}
+.header span{
+  color:#0077ff;
+}
+.header p{
+  font-size:16px;
+}
+
+/* Workout Grid */
+.workout-container{
+  max-width:1200px;
+  margin:60px auto;
+  padding:0 20px;
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap:30px;
+}
+
+/* Card */
+.workout-card{
+  background:#fff;
+  border-radius:12px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.1);
+  overflow:hidden;
+  transition:0.3s;
+}
+.workout-card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 12px 25px rgba(0,0,0,0.15);
+}
+
+.workout-card img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+}
+
+.workout-card h3{
+  padding:15px;
+  font-size:20px;
+  text-align:center;
+  color:#0077ff;
+}
+
+/* ===============================
+   AI WORKOUT ASSISTANT STYLES
+================================ */
+
+#ai-assistant {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  height: 800px;
+  width: 50%;
+  margin: 20px;
+  padding: 10px;
+}
+
+.ai-header {
+  background: #0077ff;
+  color: #fff;
+  padding: 12px;
+  font-size: 18px;
+  border-radius: 12px 12px 0 0;
+  text-align: center;
+}
+
+.ai-chat-box {
+  flex: 1;
+  padding: 20px;
+  margin: 20px;
+  overflow-y: auto;
+}
+
+.ai-msg {
+  margin-bottom: 10px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  max-width: 75%;
+  font-size: 14px;
+}
+
+.ai-user {
+  background: #0077ff;
+  color: white;
+  margin-left: auto;
+}
+
+.ai-bot {
+  background: #e9f3ff;
+  color: #333;
+}
+
+.ai-input-area {
+  display: flex;
+  border-top: 1px solid #ddd;
+}
+
+.ai-input-area input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  outline: none;
+}
+
+.ai-input-area button {
+  background: #0077ff;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  cursor: pointer;
+}
+
+.typing {
+  font-style: italic;
+  opacity: 0.7;
+  margin: 6px 0;
+}
+
+
+
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+<header style="width: 100%;">
+
+        <!-- ================= NAVBAR ================= -->
+        <nav class="navbar" style="display: flex; justify-content: space-evenly; margin-bottom: 100px;">
+            <a href="home.html" class="logo">Calo<span>Burn</span></a>
+            
+            <div class="nav-links">
+                <a href="home.html">Home</a>
+                <a href="prediction_history.html">Prediction History</a>
+                <a href="workouts.html">some Workout Sugessions</a>
+            </div>
+            
+        </nav>
+        
+</header>
+
+<div style="text-align: center; margin-bottom: 100px;">
+    <h2 style="font-size: 35px; color: #2387f9;"> Some simple and common exercise to keep your body healthy</h2>
+</div>
+
+<!-- Workout Cards -->
+<div class="workout-container">
+
+  <div class="workout-card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSTmNEO7xed07Kat2cymCijJ1Cpap_-hZN_Q&s" alt="">
+    <h3>Walking</h3>
+  </div>
+
+  <div class="workout-card">
+    <img src="https://dam.northwell.edu/m/6ffe70470865866d/Drupal-TheWell_running-endurance_AS_607692245.jpg" alt="">
+    <h3>Jogging</h3>
+  </div>
+
+  <div class="workout-card">
+    <img src="https://media.gettyimages.com/id/157563546/photo/step-by-step-illustration-of-the-sun-salutation-yoga-pose.jpg?s=612x612&w=gi&k=20&c=AyAsacnjZKmaZ8gY9sQnWCFmWbXjotRmqgy9x1v4ewY=" alt="">
+    <h3>Stretching</h3>
+  </div>
+
+  <div class="workout-card">
+    <img src="https://static.vecteezy.com/system/resources/thumbnails/000/162/096/small/pushup-01.jpg" alt="">
+    <h3>Push-Ups</h3>
+  </div>
+
+  <div class="workout-card">
+    <img src="https://t4.ftcdn.net/jpg/00/89/03/89/360_F_89038937_M6GCms3m25qJyFuLRzudxCOSO6vc8BOK.jpg" alt="">
+    <h3>Squats</h3>
+  </div>
+
+  <div class="workout-card">
+    <img src="https://cdn.mos.cms.futurecdn.net/HDN8QqB4eYL5VVfEmHPXtk.jpg" alt="">
+    <h3>Cycling</h3>
+  </div>
+
+  <div class="workout-card">
+    <img src="https://gymnation.com/media/jpbjzofv/plank2.webp?width=956&height=675&v=1dc68400a14c040" alt="">
+    <h3>Plank</h3>
+  </div>
+
+  <div class="workout-card">
+    <img src="https://www.shutterstock.com/image-photo/man-practices-multiple-yoga-poses-260nw-2526741063.jpg" alt="">
+    <h3>Yoga</h3>
+  </div>
+
+  <div class="workout-card">
+    <img src="https://media.istockphoto.com/id/1128646064/photo/unrecognizable-sportswoman-jumping-rope-on-a-bridge.jpg?s=612x612&w=0&k=20&c=LUXRGR5BjU2BPGbu73boN3OglbtweAVjsMnmOLYqkts=" alt="">
+    <h3>Skipping Rope</h3>
+  </div>
+
+  <div class="workout-card">
+    <img src="https://i0.wp.com/www.muscleandfitness.com/wp-content/uploads/2019/06/man-running-stairs-1109.jpg" alt="">
+    <h3>Stair Climbing</h3>
+  </div>
+
+</div>
+
+<!-- AI Assistant Box -->
+ <section style="display: flex;justify-content: center; width: 100%;">
+
+ 
+     <div id="ai-assistant">
+         <div class="ai-header">💬 Workout Assistant</div>
+         
+         <div style="height: 50px;"></div>
+
+         <div id="chatBox" class="ai-chat-box"></div>
+         
+         <div class="ai-input-area">
+             <input
+             type="text"
+             id="userInput"
+             placeholder="Ask about workouts, health, fitness..."
+             />
+             <button onclick="sendMessage()">Send</button>
+            </div>
+        </div>
+        
+    </section>
+
+
+<!-- ================= FOOTER ================= -->
+    <footer class="footer" style="margin-top: 300px;">
+        <div class="footer-content">
+
+            <div class="footer-col">
+                <h3>CaloBurn</h3>
+                <p>An Intelligent Health & <br>Fitness Monitoring System Using Machine Learning</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Features</h4>
+                <ul>
+                    <li>ML-powered prediction</li>
+                    <li>Model-wise calorie prediction</li>
+                    <li>Prediction history</li>
+                    <li>BMI & Daily Calorie Demand Calculation</li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Disclaimer</h4>
+                <p>Educational use only.<br>Not medical advice.</p>
+            </div>
+
+        </div>
+
+        <p class="copyright">
+            © 2025 CaloBurn. All rights reserved.
+        </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="workout.js"></script>
+
+</body>
+</html>

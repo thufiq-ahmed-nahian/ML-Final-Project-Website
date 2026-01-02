@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>CaloBurn | Home</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="home.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar">
+        <a href="home.html" class="logo">Calo<span>Burn</span></a>
+
+        <div class="nav-links">
+            <a href="home.html">Home</a>
+            <a href="prediction_history.html">Prediction History</a>
+            <a href="workouts.html">some Workout Sugessions</a>
+
+        </div>
+
+        <!-- Profile dropdown  -->
+         
+        <!-- Profile Button -->
+        <div class="profile">
+            <button class="profile-btn" id="profileToggle">
+                <img src="assets/profile.png" alt="Profile">
+            </button>
+
+            <!-- Dropdown -->
+            <div class="profile-dropdown" id="profileDropdown">
+                <img src="assets/profile.png" class="profile-img" alt="Profile">
+                <p class="profile-name">Demo User</p>
+                <p class="profile-email">demo@caloburn.com</p>
+                <button class="signout" style="display: none; width: 100px; height: 40px; margin: 15px;" onclick="Signout()">Sign out</button>
+                <button class="change-profile" style="display: none; width: 100px; height: 40px; margin: 10px; background-color: rgb(60, 144, 255); color: aliceblue;" onclick="changeProfile()">Change profile</button>
+            </div>
+        </div>
+
+    </nav>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero">
+
+        <!-- Hero text -->
+        <div class="hero-text">
+            <h1>Calo<span>Burn</span></h1>
+            <p class="tagline">An Intelligent Health & Fitness Monitoring System Using Machine Learning</p>
+
+            <div style="height: 50px;"></div>
+
+            <!-- Typing animation text -->
+            <h2 id="typing-text"></h2>
+
+            <div class="hero-buttons">
+                <a href="signin.html" class="btn signup">Sign in</a>
+                <button onclick="startPredict()" class="btn predict">Start Predicting </button>
+            </div>
+        </div>
+
+        <!-- Hero image -->
+        <div class="hero-image">
+            <img src="assets/calorie burn hero section.png" alt="ML Workout Illustration">
+        </div>
+
+    </section>
+
+
+    <!-- ================= ADDITIONAL FEATURES (BMI) ================= -->
+<section class="bmi-section">
+
+  <h2 class="bmi-title">Additional Features</h2>
+  <p class="bmi-subtitle">Check your weight status</p>
+
+  <div class="bmi-container">
+
+    <!-- LEFT: BMI FORM -->
+    <div class="bmi-form-box">
+      <h3>BMI Calculator</h3>
+
+      <input type="number" id="bmiHeight" placeholder="Height (cm)">
+      <input type="number" id="bmiWeight" placeholder="Weight (kg)">
+
+      <button onclick="calculateBMI()">Calculate BMI</button>
+
+      <p class="bmi-result" id="bmiResult"></p>
+      <p class="bmi-status" id="bmiStatus"></p>
+      <div style="height: 10px;"></div>
+      <p> <a id="more-info" href="https://www.diabetes.ca/resources/tools-resources/body-mass-index-(bmi)-calculator" style="font-style: italic; font-weight: bold; color: rgb(36, 149, 255); "> </a> </p>
+    </div>
+
+    <!-- RIGHT: BMI IMAGE -->
+    <div class="bmi-image-box">
+      <img src="assets/bmi chart.png" alt="BMI Chart">
+    </div>
+
+    <!-- ===== Daily Calorie Demand Calculator ===== -->
+<section>
+
+    <h2>Check Your Daily Calorie Demand</h2>
+    
+    <div class="calorie-card">
+        <h2> Daily Calorie Demand Calculator</h2>
+        
+        <div style="height: 50px;"></div>
+        
+        <div class="calorie-form">
+            
+            <div class="row">
+                <input type="number" id="cal_age" placeholder="Age (years)">
+                <select id="cal_gender">
+                    <option value="">Gender</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                </select>
+            </div>
+            
+            <div class="row">
+                <input type="number" id="cal_height" placeholder="Height (cm)">
+                <input type="number" id="cal_weight" placeholder="Weight (kg)">
+            </div>
+            
+            <div class="row">
+                <select id="cal_activity">
+                    <option value="">Activity Level</option>
+                    <option value="1.2">Sedentary (little or no exercise)</option>
+                    <option value="1.375">Lightly active (1–3 days/week)</option>
+                    <option value="1.55">Moderately active (3–5 days/week)</option>
+                    <option value="1.725">Very active (6–7 days/week)</option>
+                    <option value="1.9">Extra active (athlete)</option>
+                </select>
+            </div>
+            
+            <button onclick="calculateCalories()">Calculate</button>
+            
+            <div class="calorie-result" id="calorieResult"></div>
+            
+        </div>
+    </div>
+
+</section>
+    
+    
+</div>
+
+  
+
+</section>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="footer-content">
+
+            <div class="footer-col">
+                <h3>CaloBurn</h3>
+                <p>An Intelligent Health & <br>Fitness Monitoring System Using Machine Learning</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Features</h4>
+                <ul>
+                    <li>ML-powered prediction</li>
+                    <li>Model-wise calorie prediction</li>
+                    <li>Prediction history</li>
+                    <li>BMI & Daily Calorie Demand Calculation</li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Disclaimer</h4>
+                <p>Educational use only.<br>Not medical advice.</p>
+            </div>
+
+        </div>
+
+        <p class="copyright">
+            © 2025 CaloBurn. All rights reserved.
+        </p>
+    </footer>
+
+    <script src="home.js"></script>
+    </body>
+
+</html>

@@ -1,0 +1,432 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background-color: #ffffff;
+  color: #000;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+  width: 100%;
+  background-color: #2bb6e9;
+  padding: 15px 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  color: #000;
+}
+
+.logo span {
+  color: #0077ff;
+}
+
+/* Nav links */
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: #fff;
+  font-weight: 500;
+}
+
+/* =========================
+   PROFILE DROPDOWN
+========================= */
+.profile {
+  position: relative;
+}
+
+.profile-btn {
+  background: none;
+  border: none;
+}
+
+.profile-btn img {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+}
+
+/* Dropdown hidden by default */
+.profile-dropdown {
+  position: absolute;
+  top: 55px;
+  right: 0;
+  width: 220px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  padding: 15px;
+  text-align: center;
+  display: none;
+  z-index: 1000;
+}
+
+/* Show dropdown when active */
+.profile-dropdown.active {
+  display: block;
+}
+
+.profile-img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.profile-name {
+  font-weight: bold;
+}
+
+.profile-email {
+  font-size: 14px;
+  color: gray;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.hero-text {
+    max-width: 520px;
+}
+
+.hero-text h1 {
+    font-size: 38px;
+    font-weight: 800;
+}
+
+.hero-text h1 span { color: #0a6cff; }
+
+.tagline {
+    margin: 10px 0 20px;
+    color: #555;
+    font-size: 14px;
+}
+
+/* Typing text */
+#typing-text {
+    font-size: 24px;
+    color: #0a6cff;
+    min-height: 60px;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+.hero-buttons {
+    display: flex;
+    gap: 16px;
+}
+
+.btn {
+    padding: 12px 26px;
+    border-radius: 6px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.signup {
+    background: #000;
+    color: #fff;
+}
+
+.predict {
+    background: #2bb6e9;
+    color: #fff;
+}
+
+
+/* =========================
+   HERO IMAGE
+========================= */
+.hero-image {
+  max-width: 500px;
+  animation: floatIn 1.2s ease-out;
+}
+
+.hero-image img {
+  width: 100%;
+}
+
+/* Image animation */
+@keyframes floatIn {
+  from {
+    transform: translateY(80px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer {
+  width: 100%;
+  background-color: #2bb6e9;
+  color: #000;
+  padding: 40px 60px;
+  margin-top: 80px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.footer-col h3,
+.footer-col h4 {
+  margin-bottom: 10px;
+}
+
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col ul li {
+  margin-bottom: 8px;
+}
+
+.footer-col ul li::before {
+  content: "• ";
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 14px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+@media (max-width: 900px) {
+  .hero {
+    padding: 60px 40px;
+    text-align: center;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-image {
+    margin-top: 40px;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 15px 30px;
+  }
+
+  .nav-links {
+    display: none; /* mobile menu later */
+  }
+
+  .hero-text h1 {
+    font-size: 32px;
+  }
+
+  .hero-text h2 {
+    font-size: 24px;
+  }
+}
+
+/* ================= BMI SECTION ================= */
+
+.bmi-section {
+  width: 100%;
+  padding: 80px 8%;
+  background: #f4fbff;
+  text-align: center;
+}
+
+.bmi-title {
+  font-size: 42px;
+  color: #0a2540;
+  margin-bottom: 10px;
+}
+
+.bmi-subtitle {
+  font-size: 20px;
+  color: #1f7bd8;
+  margin-bottom: 50px;
+}
+
+.bmi-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+/* LEFT BOX */
+.bmi-form-box {
+  background: white;
+  padding: 40px;
+  width: 500px;
+  height: 400px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.08);
+}
+
+.bmi-form-box h3 {
+  margin-bottom: 20px;
+  color: #0a2540;
+}
+
+.bmi-form-box input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.bmi-form-box button {
+  width: 100%;
+  padding: 12px;
+  background: #1f7bd8;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.bmi-form-box button:hover {
+  background: #155fb3;
+}
+
+.bmi-result {
+  font-size: 22px;
+  margin-top: 15px;
+  color: #0a2540;
+}
+
+.bmi-status {
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+/* RIGHT BOX */
+.bmi-image-box {
+  width: 700px;
+  height: 450px;
+  border-radius: 15px;
+  border: 2px dashed #1f7bd8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+}
+
+.bmi-image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+
+.calorie-card {
+  width: 700px;
+  background: #0a2540;
+  padding: 25px;
+  border-radius: 12px;
+  margin-top: 30px;
+  box-shadow: 0 0 20px rgba(0, 140, 255, 0.3);
+  color: white;
+}
+
+.calorie-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #3fa9ff;
+}
+
+.calorie-form .row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.calorie-form input,
+.calorie-form select {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  background: #132f4c;
+  color: white;
+}
+
+.calorie-form input::placeholder {
+  color: #aaa;
+}
+
+.calorie-form button {
+  width: 100%;
+  padding: 12px;
+  background: #2196f3;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.calorie-form button:hover {
+  background: #1b7ed1;
+}
+
+.calorie-result {
+  margin-top: 15px;
+  font-size: 18px;
+  text-align: center;
+  color: #7ecbff;
+}
